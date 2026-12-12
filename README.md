@@ -3,7 +3,7 @@
 ROS 2 ve gömülü robotik projelerinin bir araya getirildiği derleme repo.
 
 Bu repo **Sefa İsmail Keskin** ([@ssefakeskin](https://github.com/ssefakeskin)) tarafından derlenmiştir.
-Projelerin yazarı ve telif sahibi **Mustafa Eren Başol**'dur; orijinal repolar aşağıdaki tabloda bağlantılıdır.
+Projelerin yazarı ve telif sahibi **Mustafa Başol**'dur; orijinal repolar aşağıdaki tabloda bağlantılıdır.
 Kaynak dosyalar, yazar bilgileri ve lisanslar değiştirilmemiştir.
 
 ## Projeler
