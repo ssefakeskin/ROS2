@@ -1,0 +1,6 @@
+**/.**/
+!.github/
+!.github/**
+
+**/__pycache__/
+**/**.egg-info/

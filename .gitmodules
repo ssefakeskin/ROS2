@@ -1,0 +1,6 @@
+[submodule "subsys_ws"]
+	path = subsys_ws
+	url = https://github.com/merenbasol42/subsys_ws.git
+[submodule "btkamr_edu"]
+	path = btkamr_edu
+	url = https://github.com/merenbasol42/btkamr_edu.git
